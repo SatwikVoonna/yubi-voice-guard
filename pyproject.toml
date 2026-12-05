@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools==69.5.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yubi-voice-guard"
+version = "1.0.0"
+description = "Deterministic Real-Time Invariant Enforcement & Fleet Auditor for Voice AI"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic==2.9.2",
+    "numpy==1.26.4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.3"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
